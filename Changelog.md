@@ -48,10 +48,10 @@ Changelog for MC12.2_Update2019
 
 02/11/19
 - Massive performance increase! up to Double. Finally figured out allot of underlying mechanics using java-virtual machine visualizer. 
-- Continued to test new farming mechanics. Worked on making it seem 'worthwhile'. 
-- MK Custom worldgen is now working....It's huge, and adds allot of extra problems, but sooo close. 
--* Hundreds of new blocks added, decorations, and structures. The ground is now littered with plants. 
--* worked on adding all this new stuff to oredict, so they play nicely with recipes. 
--* highly customized block drops, prevent inventories from being filled with crap. JSON, yay!. 
+* Continued to test new farming mechanics. Worked on making it seem 'worthwhile'. 
+* MK Custom worldgen is now working....It's huge, and adds allot of extra problems, but sooo close. 
+  * Hundreds of new blocks added, decorations, and structures. The ground is now littered with plants. 
+  * worked on adding all this new stuff to oredict, so they play nicely with recipes. 
+  * highly customized block drops, prevent inventories from being filled with crap. JSON, yay!. 
 
 
